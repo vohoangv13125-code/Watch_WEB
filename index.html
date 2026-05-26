@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang chủ | H-Watch</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">
+                <span>H-Watch</span>
+                
+            </a>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav id="navbar" class="navbar">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">Về chúng tôi</a>
+                <a href="#services" class="nav-link">Danh mục</a>
+                <a href="#products" class="nav-link">Sản phẩm</a>
+                <a href="#pricing" class="nav-link">Dịch vụ</a>
+                <a href="#contact" class="nav-link">Liên hệ</a>
+                <a href="labTH.html" class="nav-link">Lab thực</a>
+            </nav>
+            <div class="nav-icons">
+                <a href="#" class="nav-icon">
+                    <img src="images/search.svg" alt="Tìm kiếm">
+                </a>
+                <a href="#" class="nav-icon">
+                    <img src="images/heart.svg" alt="Yêu thích">
+                </a>
+                <a href="#" class="nav-icon">
+                    <img src="images/user.svg" alt="Tài khoản">
+                </a>
+            </div>
+        </div>
+    </header>
+    <section class="hero" id="home">
+        <div class="hero-slide active" style="background-image: url('images/hero3.png');">
+            <div class="hero-content">
+                <h1>H-Watch</h1>
+                <p>Đồng hồ nam, nữ và cặp đôi — thiết kế đẹp, chất lượng xứng tầm.</p>
+                <form class="search-form" id="searchForm">
+                    <input type="text" id="searchInput" placeholder="Tìm kiếm đồng hồ...">
+                    <button type="submit">Tìm kiếm</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="hero-slide" style="background-image: url('images/hero1.png');">
+            <div class="hero-content">
+                <h1>Đẳng cấp thời gian</h1>
+                <p>Bộ sưu tập đồng hồ sang trọng, tinh tế và bền bỉ.</p>
+                <form class="search-form">
+                    <input type="text" placeholder="Tìm kiếm đồng hồ...">
+                    <button type="submit">Tìm kiếm</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="hero-slide" style="background-image: url('images/hero2.png');">
+            <div class="hero-content">
+                <h1>Phong cách trong từng<br>khoảnh khắc</h1>
+                <p>Mỗi chiếc đồng hồ là một dấu ấn riêng cho lối sống hiện đại.</p>
+                <form class="search-form">
+                    <input type="text" placeholder="Tìm kiếm đồng hồ...">
+                    <button type="submit">Tìm kiếm</button>
+                </form>
+            </div>
+        </div>
+        <button class="hero-btn prev" id="prevSlide">‹</button>
+        <button class="hero-btn next" id="nextSlide">›</button>
+    </section>
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Giới thiệu về H-Watch</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="about-wrapper">
+                <div class="about-content">
+                    <h3>Đồng hồ không chỉ để xem giờ, mà còn thể hiện phong cách</h3>
+                    <p>
+                        H-Watch là website giới thiệu và kinh doanh các mẫu đồng hồ dành cho nhiều phong cách khác nhau: thanh lịch, hiện đại, thể thao và sang trọng.
+                    </p>
+                    <p>
+                        Chúng tôi mang đến những sản phẩm có thiết kế tinh tế, chất lượng ổn định và phù hợp với nhiều nhu cầu sử dụng như đi học, đi làm, dự tiệc hoặc làm quà tặng.
+                    </p>
+                    <p>
+                        Website được xây dựng nhằm giúp khách hàng dễ dàng xem thông tin sản phẩm,tham khảo dịch vụ chăm sóc đồng hồ và liên hệ khi cần tư vấn.
+                    </p>
+                    <a href="error.html" class="main-btn">Xem thêm giới thiệu</a>
+                </div>
+                <div class="about-image">
+                    <img src="images/About1.png" alt="Một số thương hiệu">
+                </div>
+            </div>
+        </div>
+        
+    </section>
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Danh mục và bộ sưu tập</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="services-wrapper">
+                <div class="collection-card">
+                    <img src="images/backgroud.png" alt="Bộ sưu tập đồng hồ">
+
+                    <div class="collection-overlay"></div>
+
+                    <div class="collection-content">
+                        <h3>Bộ sưu tập nổi bật</h3>
+                        <p>Khám phá các mẫu đồng hồ được yêu thích tại H-Watch.</p>
+                        <a href="error.html" class="btn-collection">Xem bộ sưu tập</a>
+                    </div>
+                </div>
+
+                <div class="service-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <img src="images/men.png" alt="Đồng hồ nam">
+                        </div>
+                        <h3>Đồng hồ nam</h3>
+                        <p>Mẫu đồng hồ lịch lãm, dễ phối với áo sơ mi, vest hoặc trang phục thường ngày.</p>
+                        <a href="error.html" class="btn-outline">Xem chi tiết</a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <img src="images/women.png" alt="Đồng hồ nữ">
+                        </div>
+                        <h3>Đồng hồ nữ</h3>
+                        <p>Thiết kế nhẹ nhàng, tinh tế, phù hợp đi học, đi làm và các buổi gặp gỡ.</p>
+                        <a href="error.html" class="btn-outline">Xem chi tiết</a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <img src="images/heart.png" alt="Đồng hồ cặp đôi">
+                        </div>
+                        <h3>Đồng hồ cặp đôi</h3>
+                        <p>Gợi ý các cặp đồng hồ đồng bộ về màu sắc, chất liệu và phong cách.</p>
+                        <a href="error.html" class="btn-outline">Xem chi tiết</a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <img src="images/service.png" alt="Chăm sóc đồng hồ">
+                        </div>
+                        <h3>Chăm sóc & bảo dưỡng</h3>
+                        <p>Vệ sinh dây, thay pin, kiểm tra máy và hướng dẫn bảo quản đồng hồ đúng cách.</p>
+                        <a href="#pricing" class="btn-outline">Xem dịch vụ</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="products-section" id="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Sản phẩm nổi bật</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="product-filter">
+                <button type="button" class="filter-btn active" data-filter="all">Tất cả</button>
+                <button type="button" class="filter-btn" data-filter="new">Mới</button>
+                <button type="button" class="filter-btn" data-filter="best-seller">Bán chạy</button>
+                <button type="button" class="filter-btn" data-filter="sale">Sale lớn</button>
+            </div>
+
+            <div class="product-grid">
+                <div class="product-item" data-category="new best-seller">
+                    <div class="product-card">
+                        <span class="sale-badge">-20%</span>
+                        <div class="product-image">
+                            <img src="images/product1.jpg" alt="Classic Silver">
+                        </div>
+
+                        <div class="product-content">
+                            <h3>Classic Silver</h3>
+                            <p class="product-desc">Đồng hồ cổ điển, mặt bạc, dây da thanh lịch.</p>
+
+                            <div class="product-price">
+                                <span class="price-new">1.077.600đ</span>
+                                <span class="price-old">1.347.000đ</span>
+                            </div>
+
+                            <p class="product-rating">★★★★★</p>
+                            <a href="error.html" class="product-action">Xem chi tiết</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="new sale">
+                    <div class="product-card">
+                        <span class="sale-badge">-35%</span>
+                        <div class="product-image">
+                            <img src="images/product2.avif" alt="Luxury Gold">
+                        </div>
+
+                        <div class="product-content">
+                            <h3>Luxury Gold</h3>
+                            <p class="product-desc">Đồng hồ cao cấp, tông vàng sang trọng.</p>
+
+                            <div class="product-price">
+                                <span class="price-new">13.510.250đ</span>
+                                <span class="price-old">20.785.000đ</span>
+                            </div>
+
+                            <p class="product-rating">★★★★★</p>
+                            <a href="error.html" class="product-action">Xem chi tiết</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="best-seller">
+                    <div class="product-card">
+                        <span class="sale-badge">-20%</span>
+                        <div class="product-image">
+                            <img src="images/product3.avif" alt="Sport Black">
+                        </div>
+
+                        <div class="product-content">
+                            <h3>Sport Black</h3>
+                            <p class="product-desc">Phong cách thể thao, mạnh mẽ, dễ sử dụng.</p>
+
+                            <div class="product-price">
+                                <span class="price-new">1.401.600đ</span>
+                                <span class="price-old">1.752.000đ</span>
+                            </div>
+
+                            <p class="product-rating">★★★★☆</p>
+                            <a href="error.html" class="product-action">Xem chi tiết</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="new sale">
+                    <div class="product-card">
+                        <span class="sale-badge">-15%</span>
+                        <div class="product-image">
+                            <img src="images/product4.avif" alt="Couple Moon">
+                        </div>
+
+                        <div class="product-content">
+                            <h3>Couple Moon</h3>
+                            <p class="product-desc">Đồng hồ cặp đôi, thiết kế đồng bộ và tinh tế.</p>
+
+                            <div class="product-price">
+                                <span class="price-new">2.890.000đ</span>
+                                <span class="price-old">3.250.000đ</span>
+                            </div>
+
+                            <p class="product-rating">★★★★★</p>
+                            <a href="error.html" class="product-action">Xem chi tiết</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-more">
+                <a href="error.html" class="product-more-btn">Xem tất cả sản phẩm</a>
+            </div>
+        </div>
+    </section>
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-title">
+                <h2>Bảng giá dịch vụ chăm sóc đồng hồ</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Thay pin đồng hồ</h3>
+                    </div>
+
+                    <div class="pricing-body">
+                        <p class="pricing-price">Từ 80.000đ</p>
+                        <p>Dịch vụ thay pin nhanh cho các mẫu đồng hồ pin phổ thông.</p>
+
+                        <ul>
+                            <li>Kiểm tra tình trạng pin cũ</li>
+                            <li>Thay pin mới phù hợp</li>
+                            <li>Kiểm tra hoạt động sau khi thay</li>
+                        </ul>
+                    </div>
+
+                    <div class="pricing-footer">
+                        <button type="button" class="booking-btn" data-service="battery">
+                            Đặt lịch dịch vụ
+                        </button>
+                    </div>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Vệ sinh dây đồng hồ</h3>
+                    </div>
+
+                    <div class="pricing-body">
+                        <p class="pricing-price">Từ 120.000đ</p>
+                        <p>Làm sạch dây đồng hồ, giúp sản phẩm sáng đẹp và dễ sử dụng hơn.</p>
+
+                        <ul>
+                            <li>Vệ sinh dây kim loại hoặc dây da</li>
+                            <li>Lau sạch bụi bẩn bề mặt</li>
+                            <li>Kiểm tra khóa và mắt dây</li>
+                        </ul>
+                    </div>
+
+                    <div class="pricing-footer">
+                        <button type="button" class="booking-btn" data-service="clean">
+                            Đặt lịch dịch vụ
+                        </button>
+                    </div>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Bảo dưỡng đồng hồ</h3>
+                    </div>
+
+                    <div class="pricing-body">
+                        <p class="pricing-price">Từ 350.000đ</p>
+                        <p>Kiểm tra và bảo dưỡng tổng quát giúp đồng hồ hoạt động ổn định hơn.</p>
+
+                        <ul>
+                            <li>Kiểm tra máy đồng hồ</li>
+                            <li>Vệ sinh cơ bản bên ngoài</li>
+                            <li>Tư vấn cách bảo quản</li>
+                        </ul>
+                    </div>
+
+                    <div class="pricing-footer">
+                        <button type="button" class="booking-btn" data-service="maintenance">
+                            Đặt lịch dịch vụ
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal đặt dịch vụ -->
+    <div class="modal-overlay" id="modalOverlay"></div>
+
+    <div class="service-modal" id="pricingModal">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3>Đặt lịch dịch vụ</h3>
+                <button type="button" class="modal-close" id="modalClose">×</button>
+            </div>
+
+            <form class="modal-form" id="pricingForm" action="thank-you.html" method="get">
+                <input type="hidden" id="selectedService" name="selected_service">
+
+                <div class="form-group">
+                    <label for="pricingName">Họ tên</label>
+                    <input type="text" id="pricingName" name="fullname" placeholder="Nhập họ tên">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="pricingPhone">Số điện thoại</label>
+                        <input type="text" id="pricingPhone" name="phone" placeholder="Ví dụ: 0901234567">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pricingEmail">Email</label>
+                        <input type="text" id="pricingEmail" name="email" placeholder="email@example.com">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Dịch vụ cần đặt</label>
+
+                    <div class="checkbox-list">
+                        <label>
+                            <input type="checkbox" name="services[]" value="battery" id="serviceBattery">
+                            Thay pin
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="services[]" value="clean" id="serviceClean">
+                            Vệ sinh dây
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="services[]" value="maintenance" id="serviceMaintenance">
+                            Bảo dưỡng
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="pricingRequest">Yêu cầu khác</label>
+                    <textarea id="pricingRequest" name="request" rows="4" placeholder="Nhập yêu cầu khác hoặc ghi không có"></textarea>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn-cancel" id="modalCancel">Đóng</button>
+                    <button type="submit" class="btn-submit">Gửi yêu cầu</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Liên hệ H-Watch</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Thông tin cửa hàng</h3>
+
+                    <p><strong>Tên cửa hàng:</strong> H-Watch</p>
+                    <p><strong>Địa chỉ:</strong> 180 Cao Lỗ,Phường 4,Quận 8, TP. Hồ Chí Minh</p>
+                    <p><strong>Email:</strong> dh52300614@student.stu.edu.vn</p>
+                    <p><strong>Điện thoại:</strong> 0123456789</p>
+                    <p><strong>Giờ làm việc:</strong> 8:00 - 21:00 từ thứ 2 đến Chủ nhật</p>
+                </div>
+
+                <form class="contact-form" id="contactForm" action="thank-you.html" method="get">
+                    <div class="contact-group">
+                        <label for="contactName">Tên khách hàng</label>
+                        <input type="text" id="contactName" name="name" placeholder="Nhập tên của bạn">
+                        <span class="error-message" id="contactNameError"></span>
+                    </div>
+
+                    <div class="contact-group">
+                        <label for="contactEmail">Email</label>
+                        <input type="text" id="contactEmail" name="email" placeholder="email@example.com">
+                        <span class="error-message" id="contactEmailError"></span>
+                    </div>
+
+                    <div class="contact-group">
+                        <label for="contactMessage">Nội dung</label>
+                        <textarea id="contactMessage" name="message" rows="5" placeholder="Nhập nội dung cần liên hệ"></textarea>
+                        <span class="error-message" id="contactMessageError"></span>
+                    </div>
+
+                    <button type="submit" class="contact-submit">Gửi liên hệ</button>
+                </form>
+            </div>
+        </div>
+    
+        <div class="feedback-section" id="feedback">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Khách hàng nói gì về chúng tôi</h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="feedback-carousel">
+                    <div class="feedback-item active">
+                        <div class="feedback-card">
+                            <p>
+                                "Giao diện website dễ xem, các mẫu đồng hồ được phân loại rõ ràng
+                                nên tôi chọn sản phẩm nhanh hơn."
+                            </p>
+                            <h4>— Ngọc Anh</h4>
+                        </div>
+                    </div>
+
+                    <div class="feedback-item">
+                        <div class="feedback-card">
+                            <p>
+                                "Phần thông tin sản phẩm và giá được trình bày rõ ràng,
+                                phù hợp để tham khảo trước khi mua."
+                            </p>
+                            <h4>— Minh Quân</h4>
+                        </div>
+                    </div>
+
+                    <div class="feedback-item">
+                        <div class="feedback-card">
+                            <p>
+                                "Dịch vụ chăm sóc đồng hồ có nội dung dễ hiểu,
+                                giúp tôi biết cách bảo quản đồng hồ tốt hơn."
+                            </p>
+                            <h4>— Thanh Trúc</h4>
+                        </div>
+                    </div>
+
+                    <button class="feedback-btn feedback-prev" id="feedbackPrev">‹</button>
+                    <button class="feedback-btn feedback-next" id="feedbackNext">›</button>
+
+                    <div class="feedback-dots">
+                        <button class="feedback-dot active" data-feedback="0"></button>
+                        <button class="feedback-dot" data-feedback="1"></button>
+                        <button class="feedback-dot" data-feedback="2"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>H-Watch</h3>
+                    <p>
+                        Website giới thiệu đồng hồ dành cho đồ án cuối kỳ môn
+                        Nhập môn web và ứng dụng.
+                    </p>
+                    <p>
+                        <strong>Bản quyền:</strong> &copy;2026.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Chi nhánh</h3>
+                    <p>Quận 1, TP. Hồ Chí Minh</p>
+                    <p>Quận 8, TP. Hồ Chí Minh</p>
+                    <p>Thủ Đức, TP. Hồ Chí Minh</p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Liên kết nhanh</h3>
+                    <p><a href="#about">Giới thiệu</a></p>
+                    <p><a href="#services">Dịch vụ</a></p>
+                    <p><a href="#products">Sản phẩm</a></p>
+                    <p><a href="#contact">Liên hệ</a></p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Mạng xã hội</h3>
+                    <p><a href="#">Facebook</a></p>
+                    <p><a href="#">Twitter</a></p>
+                    <p><a href="#">Instagram</a></p>
+                    <p><a href="#">YouTube</a></p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>VÕ ĐẶNG VĂN HOÀNG _ DH52300614 _ D23-TH07</p>
+            </div>
+        </div>
+    </footer>
+
+    <button type="button" class="back-to-top" id="backToTop">↑</button>
+    <script src="js/validate.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

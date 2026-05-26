@@ -1,0 +1,148 @@
+/* lab.css - trang Lab thuc hanh */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 60px;
+}
+
+body {
+    background-color: #fff;
+    color: #000;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* Khong de navbar fixed che noi dung */
+.lab-section {
+    padding: 83px 0 60px;
+    background-color: #fff;
+}
+
+/* Tieu de Lab */
+.lab-section .section-title {
+    display: block !important;
+    text-align: center;
+    margin: 0 0 40px;
+    padding: 0 !important;
+}
+
+.lab-section .section-title h2 {
+    font-size: xx-large;
+    color: black;
+    margin: 10px 0;
+}
+
+.lab-section .title-line {
+    width: 100px;
+    height: 3px;
+    background-color: #ef8d9d;
+    margin: 0 auto ;
+}
+
+/* Grid chinh */
+.lab-grid {
+    width: 94%;
+    max-width: 1440px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 28px;
+    padding: 0 !important;
+}
+
+/* Xu ly neu HTML bi lap div class="lab-grid" ben trong */
+.lab-grid > .lab-grid {
+    display: contents;
+    width: auto;
+    max-width: none;
+    margin: 0;
+    padding: 0 !important;
+}
+
+.lab-card {
+    min-height: 255px;
+    padding: 28px;
+    background-color: #fff;
+    border: 1px solid #d4d4d4;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+.lab-card h2 {
+    margin: 0 0 18px;
+    color: #000;
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 1.25;
+}
+
+.lab-list {
+    flex: 1;
+}
+
+.lab-link {
+    display: block;
+    padding: 4px 0 8px;
+    color: #000;
+    font-size: 18px;
+    line-height: 1.5;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.lab-link:hover {
+    color: #ef8d9d;
+    font-weight: bold;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.detail-btn {
+    display: block;
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px 16px;
+    background-color: #95a7bf5c;
+    border: 1px solid #000;
+    border-radius: 5px;
+    color: #000;
+    font-size: medium;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.25s;
+}
+
+.detail-btn:hover {
+    background-color: #ef8d9d;
+}
+
+#lab-thuc {
+    scroll-margin-top: 95px;
+}
+
+@media (max-width: 1200px) {
+    .lab-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 900px) {
+    .lab-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .lab-section {
+        padding-top: 105px;
+    }
+
+    .lab-section .section-title h2 {
+        font-size: 28px;
+    }
+
+    .lab-grid {
+        width: 92%;
+        grid-template-columns: 1fr;
+    }
+}
